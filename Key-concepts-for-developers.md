@@ -1,5 +1,3 @@
-
-
 ### Prefer `dcc.Link` over `html.A`
 Using `dcc.Link` means that the url will change, but the entire webpage won't reload. That leads to a much more responsive app. It also prevents creating a new database link on every page load.
 
