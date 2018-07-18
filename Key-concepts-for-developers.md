@@ -14,7 +14,7 @@ Bootstrap classes are specified with a space-separated list of class names in th
 
 
 ### App urls and links between pages are centrally defined
-See [Defining app structure](https://github.com/MartinHowarth/metaswitch-tinder/wiki/Defining-app-structure)
+See [Defining app structure](https://github.com/MartinHowarth/melinda/wiki/Defining-app-structure)
 
 
 ### Page names and tab names must be globally unique
