@@ -1,6 +1,6 @@
 # App structure
 
-App structure is defined in `metaswitch_tinder/app_structure.py`.
+App structure is defined in `melinda/app_structure.py`.
 
 This defines:
   - What the URL is for each page
