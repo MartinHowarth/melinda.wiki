@@ -1,1 +1,1 @@
-Welcome to the metaswitch-tinder wiki!
+Welcome to the melinda wiki!
